@@ -34,6 +34,7 @@ folder.
 
 - or if your're using Maven globally:
 
+
   ![bild](https://github.com/user-attachments/assets/03780ab7-e81b-4c3a-968b-04bf03dacd2c)
 
 - After the build completes successfully, run the application with:
